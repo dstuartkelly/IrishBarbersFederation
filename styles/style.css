@@ -827,7 +827,10 @@ button {
     align-items: center;
     justify-content: space-between;
     background: #0b1c15;
-    color: #c2ccc3
+    color: #c2ccc3;
+    position: sticky;
+    bottom: 0;
+    z-index: 10
 }
 
 .footer-brand .brand-name {
@@ -837,6 +840,23 @@ button {
 .footer-motto {
     font-size: var(--fs-label);
     color: #8f9e93
+}
+
+.footer-end {
+    display: flex;
+    align-items: center;
+    gap: 18px
+}
+
+.footer-social {
+    display: inline-flex;
+    opacity: .85;
+    transition: opacity .2s
+}
+
+.footer-social:hover,
+.footer-social:focus-visible {
+    opacity: 1
 }
 
 .copyright {
@@ -1452,6 +1472,10 @@ button {
     .footer-motto {
         grid-column: 1/-1;
         grid-row: 2
+    }
+
+    .footer-end {
+        justify-content: flex-end
     }
 
     .copyright {

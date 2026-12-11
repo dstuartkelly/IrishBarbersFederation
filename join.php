@@ -162,7 +162,10 @@ if (!is_string($interest) || !in_array($interest, ['standard', 'licence', 'both'
     <footer class="site-footer">
         <a class="brand footer-brand" href="index.html"><span class="brand-mark">IBF<span>✳</span></span><span class="brand-name">IRISH BARBERS<br>FEDERATION</span></a>
         <span class="footer-motto">A stronger future for barbering in Ireland. · <a href="partners.html">Partners</a> · <a href="privacy.html">Privacy</a> · Website maintained by Daniel Stuart-Kelly</span>
-        <span class="copyright">© <span id="year">2026</span> IRISH BARBERS FEDERATION</span>
+        <span class="footer-end">
+            <a class="footer-social" href="https://www.instagram.com/irishbarbersfederation/" target="_blank" rel="noopener" aria-label="Irish Barbers Federation on Instagram"><img src="images/instagram.svg" width="24" height="24" alt=""></a>
+            <span class="copyright">© <span id="year">2026</span> IRISH BARBERS FEDERATION</span>
+        </span>
     </footer>
     <script src="scripts/site.js" defer></script>
     <script src="scripts/form-handler.js"></script>
