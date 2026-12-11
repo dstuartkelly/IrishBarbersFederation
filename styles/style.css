@@ -1463,33 +1463,19 @@ button {
     }
 
     .site-footer {
-        padding: 26px 7vw;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 18px
+        min-height: 0;
+        padding: 10px 6vw;
+        gap: 12px
     }
 
-    .footer-motto {
-        grid-column: 1/-1;
-        grid-row: 2
-    }
-
-    .footer-end {
-        justify-content: flex-end
-    }
-
+    .footer-tag,
+    .footer-brand .brand-name,
     .copyright {
-        font-size: var(--fs-label);
-        text-align: right;
-        line-height: 1.5
+        display: none
     }
 
     .footer-brand .brand-mark {
         font-size: var(--fs-lead)
-    }
-
-    .footer-brand .brand-name {
-        font-size: var(--fs-label)
     }
 }
 
